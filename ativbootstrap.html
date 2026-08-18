@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Atividade 1 - Bootstrap</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: white;
+      color: black;
+    }
+
+    .card {
+      width: 18rem;
+      margin: 10px;
+      border: 1px solid black;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Site de Animais</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="#">Inicio</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Categorias
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Mamiferos</a></li>
+              <li><a class="dropdown-item" href="#">Aves</a></li>
+              <li><a class="dropdown-item" href="#">Repteis</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <h1>Animais</h1>
+  <p>tema animais</p>
+
+  <div class="d-flex flex-wrap">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=400" class="card-img-top">
+      <div class="card-body">
+        <h5 class="card-title">Leão</h5>
+        <p class="card-text">o leão e um animal carnivoro que vive na africa em grupos</p>
+        <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modalLeao">
+          Ver mais
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=400" class="card-img-top">
+      <div class="card-body">
+        <h5 class="card-title">Cachorro</h5>
+        <p class="card-text">o cachorro e um animal domestico muito comum como animal de estimação</p>
+        <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modalCachorro">
+          Ver mais
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+
+  <div class="modal fade" id="modalLeao" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Leão</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          o leão pode pesar ate 250kg, as femeas fazem a maioria das caçadas do grupo
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="modal fade" id="modalCachorro" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Cachorro</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          existe mais de 300 raças de cachorro no mundo
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
